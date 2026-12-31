@@ -5,7 +5,7 @@ export type PracticeArea = {
 };
 
 export type ProfessionalCase = {
-  id: 'bluwave-ai' | 'canada-revenue-agency';
+  id: 'streaming' | 'bluwave-ai' | 'canada-revenue-agency';
   marker: string;
   organization: string;
   headline: string;
@@ -30,7 +30,7 @@ export const content = {
     title: 'I know where systems break.',
     titleContinuation: 'I build them too.',
     summary:
-      'I build test systems for web, mobile, APIs, performance, and ML-driven products. Then I trace failures past the first convenient answer.',
+      'I test streaming apps on TVs and Xbox. Before that, I built automation for mobile apps, APIs and energy forecasts. I like figuring out why the same test gives two different answers.',
     primaryAction: 'See the work',
     secondaryAction: 'Talk to me',
     easterEgg: 'Yes, I tested this site.'
@@ -63,12 +63,26 @@ export const content = {
   },
   professionalCases: [
     {
+      id: 'streaming',
+      marker: 'Connected TV',
+      organization: 'Warner Bros. Discovery / Skydance',
+      headline: 'Same app. Different living room.',
+      introduction:
+        'As a Senior Software Developer in Test, I work on HBO Max and discovery+. A test can pass on Xbox and fail on a TV. The interesting part is figuring out whether a viewer would notice the difference.',
+      proof: [
+        'Maintain Appium UI tests across Xbox, Samsung Tizen, LG and Vizio.',
+        'Compare the steps a test took with what actually happened on screen.',
+        'Rework unreliable checks so the next failure is easier to investigate.'
+      ],
+      stack: ['Appium', 'Xbox', 'Samsung Tizen', 'LG', 'Vizio']
+    },
+    {
       id: 'bluwave-ai',
       marker: 'AI for clean energy',
       organization: 'BluWave AI',
       headline: "I didn't inherit one test stack. I built several.",
       introduction:
-        'At BluWave AI, a lean QA team covers web, iOS, Android, APIs, backend services, data flows, and ML forecasts. My job is to make that surface testable and the failures explainable.',
+        'At BluWave AI, I tested the web and mobile apps, the services behind them and the forecasts they displayed. A forecast could look accurate on average and still miss the hour of peak demand.',
       proof: [
         'Built dedicated frameworks for UI/mobile, REST and SOAP APIs, plus performance, load, and soak testing.',
         'Put the suites into Dockerized Jenkins pipelines with clean reports and Jira/Xray publishing.',
