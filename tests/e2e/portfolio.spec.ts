@@ -16,7 +16,7 @@ test.describe('portfolio experience', () => {
     await expect(page.getByRole('heading', { level: 1 })).toContainText(
       'I know where systems break.'
     );
-    await expect(page.locator('.case-study')).toHaveCount(2);
+    await expect(page.locator('.case-study')).toHaveCount(3);
     await expect(page.locator('.product-card')).toHaveCount(3);
 
     for (const href of ['#work', '#products', '#about', '#contact']) {
@@ -91,7 +91,7 @@ test('keeps the full narrative readable without JavaScript', async ({ browser })
   await page.goto(testBaseUrl);
 
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-  await expect(page.locator('.case-study')).toHaveCount(2);
+  await expect(page.locator('.case-study')).toHaveCount(3);
   await expect(page.locator('.product-card')).toHaveCount(3);
   await expect(page.getByText('Curious by default. Precise on purpose.')).toBeVisible();
 

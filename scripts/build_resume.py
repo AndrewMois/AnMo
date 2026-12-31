@@ -161,7 +161,7 @@ def build_resume():
     set_spacing(contact, after=5, line=1.0, keep_next=True)
     set_font(
         contact.add_run(
-            "Ottawa, ON  ·  613-407-7125  ·  amoiseyenko@ukr.net  ·  anmo.dev  ·  linkedin.com/in/mrskyray  ·  github.com/AndrewMois"
+            "Ottawa, ON  ·  amoiseyenko@ukr.net  ·  anmo.dev  ·  linkedin.com/in/anmou  ·  github.com/AndrewMois"
         ),
         7.9,
         STEEL,
@@ -173,7 +173,7 @@ def build_resume():
     set_spacing(profile, after=1.5, line=1.04)
     set_font(
         profile.add_run(
-            "QA Automation Engineer who builds quality systems from first principles across interfaces, APIs, backend services, data workflows, performance, and AI-driven behaviour. I combine test strategy with hands-on framework engineering, CI/CD, root-cause analysis, and a developer’s understanding of complete products."
+            "I work on UI automation for streaming apps on TVs and Xbox. When a test fails on one device, I want to know what the viewer saw and what the test expected. At BluWave AI, I built tools to answer the same kind of question across mobile apps, APIs and energy forecasts."
         ),
         8.55,
         GRAPHITE,
@@ -199,16 +199,25 @@ def build_resume():
     add_section_heading(doc, "Professional experience")
     add_job(
         doc,
+        "Senior Software Developer in Test",
+        "Nov 2026 – Present",
+        "Warner Bros. Discovery / Skydance",
+        "Ottawa, ON",
+        [
+            "Maintain Appium UI tests for HBO Max and discovery+ on Xbox, Samsung Tizen, LG and Vizio, investigating inconsistent results across devices.",
+        ],
+    )
+
+    add_job(
+        doc,
         "QA Automation Engineer",
-        "Mar 2025 – Present",
+        "Mar 2025 – Oct 2026",
         "BluWave AI",
         "Ottawa, ON",
         [
-            "Own the testing approach for AI-powered energy products across web, Android/iOS, APIs, backend services, data workflows, and forecasting behaviour.",
-            "Architected automation foundations from scratch for UI/mobile (WebdriverIO, Appium, Mocha), API regression (Bruno, Postman/Newman), SOAP/XML services, and performance programs (k6, Locust).",
-            "Integrated reliable suites into Dockerized Jenkins pipelines with environment resolution, secure configuration, normalized reporting, and Jira/Xray publishing.",
-            "Designed risk-based API coverage for identity, access control, CRUD, filtering, persistence, schemas, negative paths, and deterministic cleanup.",
-            "Validate forecasting quality through scenario-based testing and measures including MAE, RMSE, MAPE, correlation, bias, peak miss, and lag; diagnose failures across logs, APIs, dashboards, devices, and CI evidence.",
+            "Built web and mobile test frameworks with WebdriverIO, Appium and Mocha, API suites with Bruno and Postman/Newman, and load and soak tests with k6 and Locust.",
+            "Ran the suites in Docker on Jenkins and published results to Jira/Xray. Tested REST and SOAP services, including permissions, persistence and cleanup.",
+            "Checked energy forecasts for missed peaks, bias and lag, then traced discrepancies through dashboards, logs and API responses.",
         ],
     )
 
@@ -248,13 +257,13 @@ def build_resume():
         GRAPHITE,
     )
 
-    add_section_heading(doc, "Education and credentials")
+    add_section_heading(doc, "Education")
     add_education(
         doc,
         "Web Development & Internet Applications Diploma",
         "Sep 2022 – Aug 2024",
         "Algonquin College · Ottawa, ON",
-        "Dean’s Honour List · GPA 3.9 / 4.0",
+        "Dean’s Honour List",
     )
     add_education(
         doc,
@@ -265,9 +274,7 @@ def build_resume():
 
     additional = doc.add_paragraph()
     set_spacing(additional, before=2.5, after=0, line=1.0)
-    set_font(additional.add_run("RELIABILITY STATUS"), 7.8, GOLD, bold=True)
-    set_font(additional.add_run("  Valid through August 2033"), 8.0, GRAPHITE)
-    set_font(additional.add_run("     LANGUAGES"), 7.8, GOLD, bold=True)
+    set_font(additional.add_run("LANGUAGES"), 7.8, GOLD, bold=True)
     set_font(additional.add_run("  English, Ukrainian, Russian · French (basic)"), 8.0, GRAPHITE)
 
     footer = section.footer.paragraphs[0]

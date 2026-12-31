@@ -16,6 +16,7 @@ const excludedProjects = [
 describe('portfolio content', () => {
   it('contains the approved primary evidence set', () => {
     expect(content.professionalCases.map((study) => study.id)).toEqual([
+      'streaming',
       'bluwave-ai',
       'canada-revenue-agency'
     ]);

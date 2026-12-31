@@ -123,3 +123,10 @@
 - Published copy avoids em dashes and uses natural sentence structure instead.
 - Product CTAs are live-only. GitHub remains available only at the profile level in the footer.
 - This candidate was implemented and tested without a manual visual pass at Andriy's request. It is not approved for production until he reviews it.
+
+## 2026-12-31 — Streaming experience
+
+- Add Warner Bros. Discovery / Skydance as the first case and list Senior Software Developer in Test as the current position from November 2026.
+- Keep the general QA Automation Engineer headline and public contact address. Use the same LinkedIn profile in the download and footer.
+- Describe BluWave AI in the past tense. The role ran from March 2025 through October 2026.
+- The public download omits the phone number, clearance details and GPA. Application copies are separate.
